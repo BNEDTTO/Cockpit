@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Mein Cockpit</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cockpit">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEZElEQVR4nO3dQXITMRCFYUFxn9yCo7DmBtllzZqjcDoWqlJNJXmO7ZHUr3v+bw2xpPmnJxWD8+3l9a0Bn/kevQD4Ig5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckH5ELyDMv9+/7v/DP//8XbcSWxeK46Eabv/di7RSP44zTXz5NWtXUjaOFU3ceJWSlRSMY08Wn75osURKxRGSxccFlEmkSBzhWRyVSSR9HFZZHBVIJPcPwWzLGPxXeEPWyZHo0POOkJSTI1EZQ8Y154sj4yl36Vae6bGS7nA/yvWISTM5CpQxZNlLjjiynOb9UuwoQRwpzvEJ/vtyj8P/BM8w3511HOZnN4XzHq3jQCzfOJxvqblsd2oah+15LeK5X8c4PE9qNcNdO8YBE3ZxGN5A27jt3SsOt9PZz+oEvOKAFaN3ZaNumhvvkUb9Q3aTt22N4tjpztM//jGrgb/Ht5fXt+g1tLbx6E/elFnWOcWFJseU4+5f5CJTxOIb0g1nPfdG3HBbO/RXf3IsupBXGCHxk2Pp+a6+xZd+/fDy4uNYZ8/3dA7fOS5SNo6d16xqH8FxLJqc+6/WoleMfbKUnRw4r2AcUUO+3sMlMo4VMzP2Cq149cAnS8HJgVlKxeEw2B3WMEupODBXnTh8blmflZwUFkf4z4YTiTqrOpMD0xEHpCJxuD3m3dbznCJxYAXigEQckIgDEnFAIg5IxAGJOCAVicPtnRq39TynSBxYgTgghcVR492HPaLOqs7k8HnM+6zkpDpxYLpScTjcsg5rmKVUHJgrMo5i/wVo0asHfudecHJE9VHpgdIVjAOzBMdR5pMLynyWxFHZybGzj3oPlK5sHG3XNataRnOII/VnrqX+tLsv1f+oyUW/BLrwwBjiJ0dL+Jmv6T5V9zn1J8cwZYRcYWAMLh+M3/ae+xOJmC9vhQtNjqPjlXb7fSs+jCZHu/zF6EzGRjP5hhSevOLwuWmiWJ2AVxzN7HQ2c9u7XRzw4RiH2w20h+GuHeNolie1lOd+TeNorue1gu1OfeNAOOs4bG+piZz3aB1H8z6788x35x5Hsz/Bp/nvK0EcLcM5PirFjnLE0ZKc5p2y7CXTW/YFfgl0liy6NJNjyHW+R+lWni+OlvCUW841Z3qsHCV6xGTMoks5OQb/c/df4Q1ZJ8dgO0JSZ9Glj6OzSqRAFl2ROLrwRMpk0ZWKowtJpFgWXcE4unG1av9f56XKxjGsqKR2E0P9OIZ3V/ShVi5SwzsXiuOda17vh+T+IRiWIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigPQfQoY1ej7d53IAAAAASUVORK5CYII=">
+<style>
+:root{--bg:#E9EFEC;--card:#FBFCFA;--ink:#1E2B30;--mut:#5A6D71;--line:#CBD7D3;--acc:#2F7F86}
+@media(prefers-color-scheme:dark){:root{--bg:#141C1F;--card:#1E292D;--ink:#E7EEEC;--mut:#9DB0B3;--line:#33444A}}
+*{box-sizing:border-box}
+html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:28px 18px 60px}
+h1{font:400 1.05rem system-ui;color:var(--mut);margin:0 0 18px}
+.card{background:var(--card);border-left:8px solid var(--acc);border-radius:4px;padding:30px 28px 22px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between}
+.card p{font:400 clamp(1.4rem,4.6vw,1.95rem)/1.35 "Iowan Old Style","Palatino Linotype",Georgia,serif;margin:0 0 22px}
+.cat{color:var(--acc);font-weight:600;font-size:.95rem}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:6px;cursor:pointer}
+button:hover{border-color:var(--acc)}button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button.main{background:var(--acc);border-color:var(--acc);color:#fff}
+.chips button{padding:4px 11px;font-size:.9rem}.chips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{margin-top:34px}h2{font:600 1.05rem system-ui;margin:0 0 10px}
+.breath{display:flex;align-items:center;gap:22px}
+.orb{width:120px;height:120px;border-radius:50%;background:var(--acc);opacity:.85;display:grid;place-items:center;color:#fff;font-weight:600;transform:scale(.55);flex:none}
+.akku button{width:40px;padding:8px 0}.akku button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.hist{display:flex;gap:6px;align-items:flex-end;height:46px;margin-top:10px}
+.hist i{display:block;width:22px;background:var(--acc);opacity:.7;border-radius:2px 2px 0 0}
+small{color:var(--mut)}ul{padding-left:18px;margin:6px 0}li{margin:5px 0}
+</style></head><body><main>
+<h1 id="hi"></h1>
+<div class="card" id="card"><p id="txt"></p><div class="cat" id="cat"></div></div>
+<div class="row"><button class="main" id="next">Nächste Karte</button><button id="fav">Merken</button><button id="hide">Nicht mehr zeigen</button></div>
+<div class="row chips" id="chips"></div>
+<section><h2>Atmen</h2><div class="breath"><div class="orb" id="orb">·</div><div><button id="bs">Starten</button><p><small>4 Sekunden ein, 6 Sekunden aus. Der längere Ausatem beruhigt.</small></p></div></div></section>
+<section><h2>Wie voll ist mein Akku?</h2><div class="row akku" id="akku"></div><small>0 = ich kann kaum noch, 10 = ich fühle mich kraftvoll</small><div class="hist" id="hist"></div></section>
+<section><h2>Gemerkt</h2><ul id="favs"></ul></section>
+</main>
+<script>
+const D={"kategorien":{"koerper":["Körper & Bauch","#2F7F86"],"leerlauf":["Leerlauf & Unruhe","#7C6FB0"],"kritiker":["Selbstvertrauen","#B8801F"],"grenzen":["Grenzen & Nein","#B5534A"],"anfangen":["Anfangen ohne Druck","#4D8B52"],"schlaf":["Abend & Schlaf","#3C4F8A"],"menschen":["Menschen","#B85A74"],"perspektive":["Perspektive","#5B7F9E"]},
+"karten":[
+["koerper","Der Bauch ist ein typisches Stress-Ventil. Leg eine Hand auf den Bauch und atme fünfmal langsam aus. Halten die Beschwerden an, lass sie ärztlich abklären."],
+["koerper","5-Finger-Atmung: Fahr mit einem Finger die Finger der anderen Hand nach, hoch beim Einatmen, runter beim Ausatmen."],
+["koerper","Fenster-Reset: Steh kurz auf, öffne das Fenster und atme bewusst. Das Handy bleibt liegen, die Schultern werden locker."],
+["koerper","5-4-3-2-1: Fünf Dinge sehen, vier fühlen, drei hören, zwei riechen, einen Geschmack. Das holt dich aus dem Kopf zurück."],
+["koerper","Anspannen und loslassen: Geh von den Füßen bis zum Gesicht jede Muskelgruppe kurz an und löse sie wieder."],
+["koerper","Mini-Check-in: Was ist gerade am lautesten? Was zieht Energie? Was würde mir jetzt guttun?"],
+["leerlauf","Kurz mal nix: Klapp den Laptop zu, schau aus dem Fenster oder leg dir zehn Minuten die Hände auf die Augen. Pause darf der Normalfall sein."],
+["leerlauf","Die To-do-Liste wird nie leer. Sie darf offen bleiben, und du darfst trotzdem entspannen."],
+["leerlauf","Dein Wert hängt nicht davon ab, wie schnell du etwas abhakst."],
+["leerlauf","Ruhe üben geht in Stufen: erst spazieren, dann ins Café, dann ins Kino. Erfolg heißt: Ich kann das, nicht: Es fühlt sich gut an."],
+["leerlauf","Mach heute eine Sache bewusst langsam: Hände eincremen, einen Schluck trinken, die Treppe gehen."],
+["leerlauf","Bevor du zu Handy, Snack oder Glas greifst: Was fühle ich gerade? Was erhoffe ich mir davon? Was bräuchte ich stattdessen?"],
+["kritiker","Freundin-Test: Würdest du so mit einer guten Freundin reden? Wenn nicht, sag es dir so, wie du es ihr sagen würdest."],
+["kritiker","Der innere Kritiker will meist schützen, nur der Ton passt nicht. Du kannst antworten: Danke für den Hinweis, ich weiß, was ich tue."],
+["kritiker","Zehn-Jahre-Frage: Erinnere ich mich in zehn Jahren noch daran? Wenn nicht, bekommt es weniger Energie."],
+["kritiker","Fanclub-Moment: Schreib auf, worauf du heute stolz bist und wie du dich dabei gefühlt hast: geduldig, mutig, ehrlich."],
+["kritiker","Lob darf ankommen. Zweifel führen Erfolge gern auf Zufall zurück. Sammle Rückmeldungen und lies sie nach, wenn du zweifelst."],
+["kritiker","Gut genug reicht: Eine Drei plus an einem durchwachsenen Tag schlägt Aufgeben."],
+["kritiker","Social Media zeigt selten die Realität. Schau auf deinen eigenen Fortschritt statt auf die Erfolge anderer."],
+["kritiker","Frag dich: Mache ich das für mich oder weil ich glaube, dass es von mir erwartet wird?"],
+["grenzen","Ein gutes Nein ist freundlich, kurz, wertschätzend, bietet wenn möglich eine Alternative und bleibt dabei."],
+["grenzen","Ein klares Nein macht jedes Ja wertvoller, weil es nicht aus Pflicht kommt."],
+["grenzen","Wenn jemand spontan Arbeit abgibt: Sag ehrlich, dass deine Kapazität heute ausgeschöpft ist, und biete gern einen späteren Zeitpunkt an."],
+["grenzen","„Ich schaffe es heute nicht“ ist keine Schwäche, sondern eine ehrliche Einschätzung."],
+["grenzen","Mini-Entscheidung für heute: Wozu sage ich Nein? Was verschiebe ich? Wobei bitte ich um Hilfe? Wofür nehme ich mir zehn Minuten?"],
+["anfangen","Zwei-Minuten-Regel: Mach nur zwei Minuten, Schuhe an und kurz raus oder eine erste Zeile schreiben. Der Einstieg ist die größte Hürde."],
+["anfangen","Vier von sieben Tagen reichen als Ziel. Das lässt Luft für Unvorhergesehenes."],
+["anfangen","Bewegung darf Spaß machen. Wenn das Workout zu viel ist, reicht ein 20-Minuten-Spaziergang."],
+["schlaf","Brain Dump: Schreib zwei bis fünf Minuten alles auf, was im Kopf kreist, ungeordnet. Das Papier übernimmt den Nachtdienst."],
+["schlaf","Sonntagabend: Schreib die Liste für die Woche, bleib offline und notiere drei Dinge, für die du dankbar warst."],
+["schlaf","Wenn du lange wach liegst: Steh auf, tu etwas Ruhiges an einem anderen Ort und geh erst zurück, wenn du müde bist."],
+["schlaf","Schlafen verlernt man nicht. Die Müdigkeit ist da, nur der Kopf hält dich wach."],
+["schlaf","Augen-Yoga: Beweg die Augen langsam in alle Richtungen und lass den Blick weich werden. Oder leg dich mal andersherum ins Bett."],
+["menschen","Schreib jemandem: Ich denke an dich. Statt: Wir müssten mal …"],
+["menschen","Freundschafts-Inventur: Notiere drei Menschen, bei denen du dich wohlfühlst, und plane diese Woche einen Kontakt."],
+["menschen","Statt Wie geht's? frag: Was war heute das Schönste? Oder: Welche kleine Gewohnheit tut dir gerade gut?"],
+["menschen","Handys beim Essen außer Reichweite. Gemeinsam essen beruhigt auch das Nervensystem."],
+["menschen","Um Hilfe zu bitten ist okay. Die meisten helfen gern."],
+["perspektive","Gefühle sind ein Navigationssystem. Benenne sie ohne Bewertung: Da ist gerade Druck, Sorge, Gereiztheit."],
+["perspektive","Frag öfter: Was habe ich? Statt: Was fehlt mir? Drei Dinge am Abend reichen, auch kleine."],
+["perspektive","Veränderung geht in kleinen Kurskorrekturen, wie beim Piloten. Die 180-Grad-Wende ist nicht nötig."],
+["perspektive","Wenn du angeschlagen bist, ist Tempo rausnehmen aktive Selbstfürsorge und keine Faulheit."]
+]};
+const K=D.kategorien,C=D.karten.map((c,i)=>({i,k:c[0],t:c[1]}));
+let S={seen:[],hid:[],fav:[],akku:{}};try{S=Object.assign(S,JSON.parse(localStorage.getItem('cockpit')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('cockpit',JSON.stringify(S))}catch(e){}};
+const $=id=>document.getElementById(id);let cur=null,flt='alle';
+const pool=()=>C.filter(c=>!S.hid.includes(c.i)&&(flt==='alle'||c.k===flt));
+function draw(){let p=pool();if(!p.length){$('txt').textContent='Hier ist gerade nichts. Wähle eine andere Gruppe.';$('cat').textContent='';return}
+ let u=p.filter(c=>!S.seen.includes(c.i)&&(!cur||c.i!==cur.i));if(!u.length){S.seen=[];u=p.filter(c=>!cur||c.i!==cur.i||p.length===1)}
+ cur=u[Math.floor(Math.random()*u.length)];S.seen.push(cur.i);save();show()}
+function show(){$('txt').textContent=cur.t;$('cat').textContent=K[cur.k][0];$('card').style.borderColor=K[cur.k][1];document.documentElement.style.setProperty('--acc',K[cur.k][1]);$('fav').textContent=S.fav.includes(cur.i)?'Gemerkt ✓':'Merken'}
+function chips(){$('chips').innerHTML='';[['alle','Alle']].concat(Object.keys(K).map(k=>[k,K[k][0]])).forEach(([k,l])=>{const b=document.createElement('button');b.textContent=l;b.className=flt===k?'on':'';b.onclick=()=>{flt=k;chips();draw()};$('chips').appendChild(b)})}
+function favs(){$('favs').innerHTML=S.fav.length?'':'<li><small>Noch nichts gemerkt.</small></li>';S.fav.forEach(i=>{const li=document.createElement('li');li.textContent=C[i].t;$('favs').appendChild(li)})}
+$('next').onclick=draw;
+$('fav').onclick=()=>{if(!cur)return;S.fav=S.fav.includes(cur.i)?S.fav.filter(x=>x!==cur.i):S.fav.concat(cur.i);save();show();favs()};
+$('hide').onclick=()=>{if(!cur)return;S.hid.push(cur.i);S.fav=S.fav.filter(x=>x!==cur.i);save();favs();draw()};
+const day=d=>d.toISOString().slice(0,10),today=day(new Date());
+function akku(){$('akku').innerHTML='';for(let n=0;n<=10;n++){const b=document.createElement('button');b.textContent=n;b.className=S.akku[today]===n?'on':'';b.onclick=()=>{S.akku[today]=n;save();akku()};$('akku').appendChild(b)}
+ $('hist').innerHTML='';for(let d=6;d>=0;d--){const k=day(new Date(Date.now()-d*864e5)),v=S.akku[k];const e=document.createElement('i');e.style.height=v==null?'3px':(4+v*4.2)+'px';e.title=k+(v==null?'':': '+v);$('hist').appendChild(e)}}
+let bt=null,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+$('bs').onclick=()=>{const o=$('orb');if(bt){clearTimeout(bt);bt=null;$('bs').textContent='Starten';o.style.transform='scale(.55)';o.textContent='·';return}
+ $('bs').textContent='Stopp';let ein=true;(function z(){o.textContent=ein?'ein':'aus';o.style.transition=reduce?'none':'transform '+(ein?4:6)+'s ease-in-out';o.style.transform=ein?'scale(1)':'scale(.55)';bt=setTimeout(()=>{ein=!ein;z()},ein?4000:6000)})()};
+const h=new Date().getHours();$('hi').textContent=h<11?'Guten Morgen':h<18?'Hallo':'Guten Abend';
+chips();akku();favs();draw();
+</script></body></html>
